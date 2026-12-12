@@ -21,8 +21,9 @@ DAMAGE_REPAIR_ESTIMATES = {
     "dent": 8000,
     "scratch": 3000,
     "crack": 7000,
-    "broken_light": 5000,
-    "broken_glass": 12000
+    "broken_lamp": 5000,
+    "shattered_glass": 12000,
+    "flat_tire": 4000
 }
 DEFAULT_DAMAGE_REPAIR_ESTIMATE = 5000
 
